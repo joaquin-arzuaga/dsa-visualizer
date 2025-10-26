@@ -1,0 +1,1 @@
+export type Comparator<K> = (a: K, b: K) => number;
